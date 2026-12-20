@@ -131,7 +131,7 @@ Upload the notebook, run it, and upload `credit_card_default_data.xlsx` when pro
 
 ## Author
 
-*Your name* | *LinkedIn link* | *Email*
+*Athiban Thangarasu* | *https://github.com/athiban1515* | *athiban1515@gmail.com*
 
 ## Data licence
 
